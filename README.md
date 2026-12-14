@@ -83,14 +83,6 @@
 
 ---
 
-## 📈 GitHub Analytics
-
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FaijAhamed-ML&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="48%" />
-</div>
-
----
-
 <div align="center">
 
   ### 📫 Let's build something together
